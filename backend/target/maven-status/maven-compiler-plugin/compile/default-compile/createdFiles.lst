@@ -1,0 +1,9 @@
+com\example\ainaojin\model\ChatRoomSummary.class
+com\example\ainaojin\riddle\Riddle.class
+com\example\ainaojin\controller\ChatController.class
+com\example\ainaojin\model\ChatRoom$Message.class
+com\example\ainaojin\riddle\RiddleBank.class
+com\example\ainaojin\service\ChatService.class
+com\example\ainaojin\config\WebConfig.class
+com\example\ainaojin\model\ChatRoom.class
+com\example\ainaojin\AinAojinApplication.class
